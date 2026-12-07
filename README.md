@@ -75,3 +75,7 @@ Thank you so much for your interest in my project! If you want to go a step furt
 
 Copyright (c) Michael Kolesidis  
 Licensed under the [GNU Affero General Public License v3.0](https://www.gnu.org/licenses/agpl-3.0.html).
+
+## Open Web Arcade build
+
+The `openwebarcade` branch carries a static build in `dist` for Open Web Arcade. The original title font, Nickname DEMO, is not freely redistributable, so Londrina Solid Black (SIL OFL 1.1, `public/fonts/OFL.txt`) replaces it under the same CSS family name, and the logo lettering in the SVG and PNG logos was redrawn with it. See `CREDITS.txt`. Upstream: https://github.com/michaelkolesidis/beachy-beachy-ball

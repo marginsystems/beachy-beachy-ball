@@ -1,6 +1,6 @@
 @font-face {
   font-family: 'Nickname';
-  src: url('../fonts/nickname.otf');
+  src: url('../fonts/LondrinaSolid-Black.ttf') format('truetype');
 }
 
 /***********/
@@ -19,6 +19,7 @@
   -webkit-user-drag: none;
   -moz-user-drag: none;
   font-family: 'Nickname', sans-serif;
+  text-transform: uppercase;
 }
 
 a,
