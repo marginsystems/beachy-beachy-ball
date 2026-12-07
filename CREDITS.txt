@@ -1,5 +1,7 @@
 Beachy Beachy Ball is by Michael Kolesidis, https://github.com/michaelkolesidis/beachy-beachy-ball, AGPL-3.0-or-later.
 
-Music: "Beachfront Celebration" by Kevin MacLeod (incompetech.com), licensed under Creative Commons Attribution.
+Music: "Beachfront Celebration" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
 
 Font: Londrina Solid Black by the Londrina Solid Authors, SIL Open Font License 1.1 (public/fonts/OFL.txt). It replaces the Nickname DEMO font of the original, which is not freely redistributable; the BEACHY BEACHY BALL! lettering in the logo SVGs was redrawn with it.
